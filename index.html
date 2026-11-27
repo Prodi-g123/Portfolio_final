@@ -12,16 +12,17 @@
     <title>Portfolio</title>
 </head>
 <body>
+    <div id="app"> <!-- div wrapper for Vue app -->
     <header>
         <nav>
             <div class="logo">Raul Camarena</div>
-                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <button class="menu-toggle" @click="toggleMenu" aria-label="Toggle menu"><!--@click replaces the addEventListener in javascript-->
                     ☰
                 </button>
-            <ul class="navbar" id="navbar">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="navbar" :class="{ active: isMenuOpen }">
+                <li><a href="#about" @click.prevent="scrollTo('about')">About</a></li>
+                <li><a href="#projects" @click.prevent="scrollTo('projects')">Projects</a></li>
+                <li><a href="#contact" @click.prevent="scrollTo('contact')">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -32,7 +33,7 @@
         <span class="decor-shape square"></span>
         <h1>Hi, I'm Raul Camarena.</h1>
         <p>I like building things for the web and currently polishing my web dev skills</p>
-        <a href="#projects" class="btn">See my work</a>
+        <a href="#projects" @click.prevent="scrollTo('projects')" class="btn">See my work</a>
     </section>
     <!--Section divider-->
     <section id="about">
@@ -57,7 +58,14 @@
     <section id="projects">
         <h2>Projects</h2>
         <div class="project-grid">
-            <article class="card">
+            <article class="card" v-for="project in projects" :key="project.title"> <!--:key is the unique identifier used for loops (v-for) and must be unique-->
+                <h3>{{ project.title}}</h3>
+                <p>{{ project.description}}</p>
+                <p class="tech-stack">Built with{{ project.tech }}</p>
+                <a :href="project.liveDemo">LiveDemo</a>
+                <a :href="project.githubLink">Github</a>
+            </article>
+            <!-- <article class="card">
                 <h3>Architect Business Site</h3>
                 <p>A custom informational website built to promote a local architecture business that ultimately did not launch.</p>
                 <p>Built with HTML, CSS, JavaScript</p>
@@ -80,7 +88,7 @@
                 <p>A playground site used to test various modern CSS design styles (including neobrutalism).</p>
                 <p>Built with HTML, CSS, JavaScript</p>
                 <a href="#">Live demo</a><a href="#" target="_blank" rel="noopener noreferrer">Github</a>
-            </article>
+            </article> -->
         </div>
     </section>
     <!--Section divider-->
@@ -100,7 +108,9 @@
     <footer class="footer">
         <p>&copy; 2026 Raul Camarena. Built with HTML, CSS, and JavaScript</p>
     </footer>
-    <script src="logic.js"></script>
-    <!--Test-->
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="app.js"></script>
+    
 </body>
 </html>
