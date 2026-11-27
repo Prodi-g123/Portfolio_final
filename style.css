@@ -35,10 +35,10 @@ main, header, footer {
     padding: 0 24px;
 }
 
-section{
+ /* section{
     padding: 10px 0;
-    scroll-margin-top: 1vh; /* Adjust this number based on how tall your header is */
-}
+    scroll-margin-top: 1vh; /* Adjust this number based on how tall your header is
+}  */
 
 header{
     padding-top: 24px;
@@ -81,6 +81,10 @@ p{
     margin-bottom: 24px;
 }
 
+footer p {
+    font-size: 0.8rem;
+}
+
 .navbar{
     list-style: none;
     display: flex;
@@ -102,7 +106,7 @@ p{
 }
 
 #projects {
-    padding-top: 8vh;
+    padding-top: 20vh;
 }
 
 .project-grid{
@@ -137,7 +141,10 @@ article p:nth-child(3) {
 }
 
 
-.card{
+.card {
+    display: flex;
+    flex-direction: column;
+    margin-top: min(5vh);
     background-color: var(--primary);
     border: var(--border-thick);
     border-radius: var(--radius);
@@ -166,6 +173,7 @@ article p:nth-child(3) {
 
 #contact {
     margin-top: 20vh;
+    margin-bottom: 10vh;
 }
 
 .contact-links{
@@ -204,8 +212,8 @@ article p:nth-child(3) {
 
 #hero{
     position: relative; /*this tells the shapes to stay inside this section*/
-    padding-top: 120px; /*Give the hero some room at the top*/
-    padding-bottom: 120px;
+    padding-top: 20vh; /*Give the hero some room at the top*/
+    padding-bottom: 30vh;
 
 }
 
@@ -273,14 +281,6 @@ article p:nth-child(3) {
         padding-top: 15vh; /*Give the hero some room at the top*/
         padding-bottom: 15vh;
 
-    }
-
-    #projects {
-        padding-top: 3vh;
-    }
-
-    footer {
-        padding-top: 15vh;
     }
 
     .menu-toggle {
