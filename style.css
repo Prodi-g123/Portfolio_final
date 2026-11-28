@@ -18,7 +18,7 @@ html {
     --shadow-color: #424242;
     --border-thick: 3px solid var(--text);
     --border-thin: 2px solid var(--text);
-    --hard-shadow: 5px 5px 0px var(--text);
+    --hard-shadow: 8px 8px 0px var(--text);
     --radius: 12px;
 }
 
@@ -127,7 +127,7 @@ article p:nth-child(3) {
     color: var(--text);
     border: var(--border-thick);
     border-radius: 8px;
-    box-shadow: 4px 4px 0px var(--text);/*understand later*/
+    box-shadow: 6px 6px 0px var(--text);/*understand later*/
     padding: 12px 24px;
     font-weight: 700;
     font-size: 1.125rem;
@@ -167,7 +167,7 @@ article p:nth-child(3) {
 }
 .card:hover{
     transform: translate(-4px, -4px);
-    box-shadow: 9px 9px 0px #424242;
+    box-shadow: 12px 12px 0px #424242;
 
 }
 
@@ -203,7 +203,7 @@ article p:nth-child(3) {
     border-radius: 8px;
     font-weight: 700;
     font-size: 0.9rem;
-    box-shadow: 2px 2px 0px var(--text);
+    box-shadow: 5px 5px 0px var(--text);
 }
 
 .skills-list li:nth-child(3){
@@ -238,7 +238,7 @@ article p:nth-child(3) {
     height: 24px;
     background-color: var(--secondary);
     border: var(--border-thin);
-    box-shadow: 2px 2px 0px var(--text); /* Added the shadow to match the theme */;
+    box-shadow: 4px 4px 0px var(--text); /* Added the shadow to match the theme */;
     left: 45%;
     bottom: 35%;
     transform: rotate(-15deg);
@@ -252,7 +252,7 @@ article p:nth-child(3) {
     font-size: 1.5rem;
     padding: 4px 12px;
     cursor: pointer;
-    box-shadow: 2px 2px 0px var(--text);
+    box-shadow: 5px 5px 0px var(--text);
     color: var(--text);
 }
 

@@ -18,6 +18,7 @@ createApp({
             }
         }
 
+        //projects information object
         const projects = ref([
             {
                 title: "Architect Business Site",
